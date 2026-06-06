@@ -1,0 +1,9 @@
+*
+!.gitignore
+
+# folders
+!patches/
+
+# extensions
+!*.sh
+!*.patch
