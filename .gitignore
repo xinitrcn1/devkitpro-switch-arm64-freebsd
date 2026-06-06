@@ -4,6 +4,25 @@
 # folders
 !patches/
 
+!files/
+!files/base_tools
+!files/base_rules
+!files/*.c
+
+!project/
+!project/include/
+!project/source/
+!project/romfs/
+
 # extensions
+!README.md
+!LICENSE
+!Makefile
+!*.jpg
 !*.sh
 !*.patch
+!*.c
+!*.h
+!*.cpp
+!*.hpp
+!*.glsl
